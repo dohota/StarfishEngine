@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+default-members = ["crates/engine"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+
+# Engine 内部模块
+engine = { path = "crates/engine" }
+engine-app = { path = "crates/engine-app" }
+engine-ecs = { path = "crates/engine-ecs" }
+engine-transform = { path = "crates/engine-transform" }
+engine-platform = { path = "crates/engine-platform" }
+engine-render = { path = "crates/engine-render" }
+
+# Bevy 基础设施
+bevy_ecs = { version = "=0.20.1", features = ["multi_threaded"] }
+bevy_app = "=0.20.1"
+bevy_time = "=0.20.1"
+bevy_transform = "=0.20.1"
+
+# Starfish 本地依赖
+starfish-we = { path = "../starfish/crates/starfish-we" }
+starfish-std = { path = "../starfish/crates/starfish-std", features = ["we"] }
+starfish-render = { path = "../starfish/crates/starfish-render", features = ["we"] }
+
+# GPU
+wgpu = { version = "=30.0.1", default-features = false, features = [
+    "std", "parking_lot", "dx12", "metal",
+    "vulkan", "gles", "wgsl", "webgl", "webgpu",
+] }
