@@ -1,0 +1,8 @@
+[package]
+name = "engine-platform"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+starfish-we.workspace = true
+starfish-std.workspace = true

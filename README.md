@@ -15,4 +15,13 @@ https://github.com/GuYeying/starfish
 rua脚本可以调用引擎的api，引擎又调用starfish，egui，骨骼动画，声音，rapier物理
 借鉴Dust，Veloren等voxel引擎，还有bevy，fyrox的ui引擎。除了ecs板块，别的方面也可以用ecs
 
-v0.0 初始化引擎，几乎无内容
+engine	引擎统一入口
+engine-app	生命周期、插件、游戏循环
+engine-ecs	实体组件系统
+engine-transform	空间变换与实体层级
+engine-platform	Starfish 窗口、输入及平台适配
+engine-render	Starfish GPU 渲染适配
+bevy_time 和 starfish-time 可能有部分重复
+
+v0.0.0 初始化引擎，几乎无内容
+v0.0.1 

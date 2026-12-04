@@ -1,0 +1,26 @@
+[package]
+name = "engine"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = []
+
+desktop = [
+    "dep:engine-platform",
+    "dep:engine-render",
+]
+
+[dependencies]
+engine-app.workspace = true
+engine-ecs.workspace = true
+engine-transform.workspace = true
+
+bevy_ecs.workspace = true
+
+engine-platform = { workspace = true, optional = true }
+engine-render = { workspace = true, optional = true }
+
+[[example]]
+name = "window"
+required-features = ["desktop"]

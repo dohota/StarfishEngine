@@ -10,7 +10,6 @@ edition = "2024"
 [workspace.dependencies]
 
 # Engine 内部模块
-engine = { path = "crates/engine" }
 engine-app = { path = "crates/engine-app" }
 engine-ecs = { path = "crates/engine-ecs" }
 engine-transform = { path = "crates/engine-transform" }
@@ -23,10 +22,12 @@ bevy_app = "=0.20.1"
 bevy_time = "=0.20.1"
 bevy_transform = "=0.20.1"
 
-# Starfish 本地依赖
-starfish-we = { path = "../starfish/crates/starfish-we" }
-starfish-std = { path = "../starfish/crates/starfish-std", features = ["we"] }
-starfish-render = { path = "../starfish/crates/starfish-render", features = ["we"] }
+# Starfish：直接使用 GitHub 仓库
+starfish-we = { git = "https://github.com/GuYeying/starfish.git", branch = "main" }
+
+starfish-std = { git = "https://github.com/GuYeying/starfish.git", branch = "main", features = ["we"] }
+
+starfish-render = { git = "https://github.com/GuYeying/starfish.git", branch = "main", features = ["we"] }
 
 # GPU
 wgpu = { version = "=30.0.1", default-features = false, features = [

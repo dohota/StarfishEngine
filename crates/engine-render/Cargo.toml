@@ -1,0 +1,10 @@
+[package]
+name = "engine-render"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+starfish-render.workspace = true
+wgpu.workspace = true
+
+bevy_ecs.workspace = true

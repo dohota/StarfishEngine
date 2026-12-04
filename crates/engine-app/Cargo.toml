@@ -1,0 +1,11 @@
+[package]
+name = "engine-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bevy_app.workspace = true
+bevy_ecs.workspace = true
+bevy_time.workspace = true
+
+engine-transform.workspace = true
