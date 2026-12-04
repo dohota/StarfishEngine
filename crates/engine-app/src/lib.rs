@@ -7,14 +7,9 @@ pub struct EngineCorePlugin;
 
 impl Plugin for EngineCorePlugin {
     fn build(&self, app: &mut App) {
-        app.add_plugins((
-            TimePlugin,
-            TransformPlugin,
-        ));
+        app.add_plugins((TimePlugin, TransformPlugin));
 
-        app.insert_resource(
-            Time::<Fixed>::from_hz(60.0)
-        );
+        app.insert_resource(Time::<Fixed>::from_hz(60.0));
     }
 }
 
@@ -35,11 +30,7 @@ pub mod prelude {
     pub use bevy_app::prelude::*;
     pub use bevy_time::{Fixed, Time, Timer, TimerMode};
 
-    pub use crate::{
-        EngineCorePlugin,
-        create_app,
-        prepare_app,
-    };
+    pub use crate::{EngineCorePlugin, create_app, prepare_app};
 }
 
 #[cfg(test)]
@@ -68,9 +59,6 @@ mod tests {
             app.update();
         }
 
-        assert_eq!(
-            app.world().resource::<Counter>().0,
-            100
-        );
+        assert_eq!(app.world().resource::<Counter>().0, 100);
     }
 }

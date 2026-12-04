@@ -4,7 +4,7 @@ pub use starfish_render::render_entry::RenderEntry;
 
 pub use wgpu;
 pub use wgpu::Color;
-
+pub mod sprite_gpu;
 use bevy_ecs::prelude::*;
 
 #[derive(Resource, Debug, Clone, Copy)]

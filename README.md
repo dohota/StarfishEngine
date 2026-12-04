@@ -13,7 +13,6 @@ component manager:负责组件的存储方式，生命周期，查询接口，�
 https://github.com/GuYeying/starfish
 该引擎目前依赖starfish，但将来也可以换一个更好的底层。基于该引擎可做cdda，矮人要塞，mc
 rua脚本可以调用引擎的api，引擎又调用starfish，egui，骨骼动画，声音，rapier物理
-借鉴Dust，Veloren等voxel引擎，还有bevy，fyrox的ui引擎。除了ecs板块，别的方面也可以用ecs
 
 engine	引擎统一入口
 engine-app	生命周期、插件、游戏循环
@@ -23,5 +22,4 @@ engine-platform	Starfish 窗口、输入及平台适配
 engine-render	Starfish GPU 渲染适配
 bevy_time 和 starfish-time 可能有部分重复
 
-v0.0.0 初始化引擎，几乎无内容
-v0.0.1 
+v0.1.0:能写出sprites上下左右移动的example了，接下来深入挖掘voxel系统（借鉴Dust，Veloren，Voxelize，bevy-voxel

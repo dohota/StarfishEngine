@@ -1,0 +1,11 @@
+[package]
+name = "engine-render2d"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bevy_app.workspace = true
+bevy_ecs.workspace = true
+bevy_transform.workspace = true
+glam.workspace = true
+bytemuck.workspace = true

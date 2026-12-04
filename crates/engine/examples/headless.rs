@@ -12,37 +12,23 @@ impl Plugin for GamePlugin {
     fn build(&self, app: &mut App) {
         app.add_systems(Startup, setup);
 
-        app.add_systems(
-            Update,
-            (movement, print_position).chain(),
-        );
+        app.add_systems(Update, (movement, print_position).chain());
     }
 }
 
 fn setup(mut commands: Commands) {
-    commands.spawn((
-        Player,
-        Transform::from_xyz(0.0, 0.0, 0.0),
-        Velocity(2.0),
-    ));
+    commands.spawn((Player, Transform::from_xyz(0.0, 0.0, 0.0), Velocity(2.0)));
 }
 
-fn movement(
-    mut query: Query<(&mut Transform, &Velocity)>,
-) {
+fn movement(mut query: Query<(&mut Transform, &Velocity)>) {
     for (mut transform, velocity) in &mut query {
         transform.translation.x += velocity.0;
     }
 }
 
-fn print_position(
-    query: Query<&Transform, With<Player>>,
-) {
+fn print_position(query: Query<&Transform, With<Player>>) {
     for transform in &query {
-        println!(
-            "Player position: {:?}",
-            transform.translation
-        );
+        println!("Player position: {:?}", transform.translation);
     }
 }
 

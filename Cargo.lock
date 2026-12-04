@@ -834,8 +834,10 @@ dependencies = [
  "bevy_ecs",
  "engine-app",
  "engine-ecs",
+ "engine-input",
  "engine-platform",
  "engine-render",
+ "engine-render2d",
  "engine-transform",
 ]
 
@@ -857,9 +859,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "engine-input"
+version = "0.1.0"
+dependencies = [
+ "bevy_app",
+ "bevy_ecs",
+]
+
+[[package]]
 name = "engine-platform"
 version = "0.1.0"
 dependencies = [
+ "engine-input",
  "starfish-std",
  "starfish-we",
 ]
@@ -869,8 +880,21 @@ name = "engine-render"
 version = "0.1.0"
 dependencies = [
  "bevy_ecs",
+ "bytemuck",
+ "engine-render2d",
  "starfish-render",
  "wgpu",
+]
+
+[[package]]
+name = "engine-render2d"
+version = "0.1.0"
+dependencies = [
+ "bevy_app",
+ "bevy_ecs",
+ "bevy_transform",
+ "bytemuck",
+ "glam",
 ]
 
 [[package]]

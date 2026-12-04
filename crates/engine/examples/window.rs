@@ -1,9 +1,6 @@
 use engine::prelude::*;
 
-use engine::desktop::{
-    WindowConfig,
-    run_desktop,
-};
+use engine::desktop::{WindowConfig, run_desktop};
 
 use engine::render::Color;
 
@@ -15,10 +12,7 @@ impl Plugin for DemoPlugin {
     }
 }
 
-fn animate_color(
-    time: Res<Time>,
-    mut clear_color: ResMut<ClearColor>,
-) {
+fn animate_color(time: Res<Time>, mut clear_color: ResMut<ClearColor>) {
     let t = time.elapsed_secs_f64();
 
     clear_color.0 = Color {
@@ -34,10 +28,5 @@ fn main() {
 
     app.add_plugins(DemoPlugin);
 
-    engine::platform::block_on(
-        run_desktop(
-            app,
-            WindowConfig::default(),
-        )
-    ).expect("Engine failed");
+    engine::platform::block_on(run_desktop(app, WindowConfig::default())).expect("Engine failed");
 }

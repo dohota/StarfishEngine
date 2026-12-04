@@ -15,6 +15,8 @@ desktop = [
 engine-app.workspace = true
 engine-ecs.workspace = true
 engine-transform.workspace = true
+engine-input.workspace = true
+engine-render2d.workspace = true
 
 bevy_ecs.workspace = true
 
@@ -23,4 +25,8 @@ engine-render = { workspace = true, optional = true }
 
 [[example]]
 name = "window"
+required-features = ["desktop"]
+
+[[example]]
+name = "sprites"
 required-features = ["desktop"]

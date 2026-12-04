@@ -6,3 +6,5 @@ edition.workspace = true
 [dependencies]
 starfish-we.workspace = true
 starfish-std.workspace = true
+
+engine-input.workspace = true

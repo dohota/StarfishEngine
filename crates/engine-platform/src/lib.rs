@@ -1,7 +1,7 @@
 pub use starfish_we::*;
 
 pub use starfish_std::app_entry;
-
+pub mod input_bridge;
 #[cfg(not(target_arch = "wasm32"))]
 pub use starfish_std::app::block_on;
 

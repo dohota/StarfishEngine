@@ -8,3 +8,6 @@ starfish-render.workspace = true
 wgpu.workspace = true
 
 bevy_ecs.workspace = true
+
+engine-render2d.workspace = true 
+bytemuck.workspace = true
