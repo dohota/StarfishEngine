@@ -22,7 +22,7 @@ pub async fn run_desktop(
     mut app: App,
     config: WindowConfig,
 ) -> Result<(), Box<dyn std::error::Error>> {
-    let mut window = Window::builder()
+    let window = Window::builder()
         .title(&config.title)
         .size((config.width, config.height))
         .build()
