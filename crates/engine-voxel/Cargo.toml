@@ -1,0 +1,21 @@
+[package]
+name = "engine-voxel"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = []
+voxelize-backend = [
+    "dep:voxelize-core",
+    "dep:voxelize-mesher",
+]
+
+[dependencies]
+bevy_ecs.workspace = true
+bevy_app.workspace = true
+glam.workspace = true
+
+block-mesh.workspace = true
+
+voxelize-core = { workspace = true, optional = true }
+voxelize-mesher = { workspace = true, optional = true }

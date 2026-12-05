@@ -22,5 +22,5 @@ engine-platform	Starfish 窗口、输入及平台适配
 engine-render	Starfish GPU 渲染适配
 bevy_time 和 starfish-time 可能有部分重复
 
-v0.1.0:能写出sprites上下左右移动的example了，接下来深入挖掘voxel系统（借鉴Dust，Veloren，Voxelize，bevy-voxel-world
-v0.1.1:修复bug
+v0.1.0:能写出sprites上下左右移动的example了，接下来深入挖掘voxel系统（借鉴Dust，Veloren，bevy-voxel-world
+v0.2.0:借鉴Voxelize，希望基于此能凑出mc的完整骨架

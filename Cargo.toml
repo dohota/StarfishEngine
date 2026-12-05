@@ -40,3 +40,9 @@ engine-render2d = { path = "crates/engine-render2d" }
 
 glam = "=0.33.12"
 bytemuck = { version = "=1.25.2", features = ["derive"] }
+engine-voxel = { path = "crates/engine-voxel" }
+
+block-mesh = "=0.2.0"
+
+voxelize-core = "=3.0.0"
+voxelize-mesher = "=3.0.0"

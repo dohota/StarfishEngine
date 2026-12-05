@@ -27,3 +27,9 @@ pub mod prelude {
         Camera2d, ExtractSprites, RenderFrame, Sprite, SpritePlugin, Viewport,
     };
 }
+
+#[cfg(feature = "voxel")]
+pub use engine_voxel as voxel;
+
+#[cfg(feature = "voxel")]
+pub use engine_voxel::prelude::*;

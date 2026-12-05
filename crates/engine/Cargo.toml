@@ -11,6 +11,8 @@ desktop = [
     "dep:engine-render",
 ]
 
+voxel = ["dep:engine-voxel"]
+
 [dependencies]
 engine-app.workspace = true
 engine-ecs.workspace = true
@@ -22,6 +24,7 @@ bevy_ecs.workspace = true
 
 engine-platform = { workspace = true, optional = true }
 engine-render = { workspace = true, optional = true }
+engine-voxel = { workspace = true, optional = true }
 
 [[example]]
 name = "window"
