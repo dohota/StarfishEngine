@@ -33,3 +33,11 @@ required-features = ["desktop"]
 [[example]]
 name = "sprites"
 required-features = ["desktop"]
+
+[dev-dependencies]
+glam.workspace = true
+bytemuck.workspace = true
+
+[[example]]
+name = "voxel_desktop"
+required-features = ["desktop", "voxel"]

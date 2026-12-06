@@ -856,6 +856,7 @@ name = "engine"
 version = "0.1.0"
 dependencies = [
  "bevy_ecs",
+ "bytemuck",
  "engine-app",
  "engine-ecs",
  "engine-input",
@@ -864,6 +865,7 @@ dependencies = [
  "engine-render2d",
  "engine-transform",
  "engine-voxel",
+ "glam 0.33.12",
 ]
 
 [[package]]
