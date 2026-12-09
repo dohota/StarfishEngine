@@ -1,5 +1,5 @@
 package com.example.examplemod;
-
+import com.example.examplemod.command.GenesisCommands;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -86,6 +86,14 @@ public class ExampleMod {
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+
+        NeoForge.EVENT_BUS.addListener(
+        GenesisCommands::register
+);
+
+NeoForge.EVENT_BUS.addListener(
+        GenesisCommands::onServerStopping
+);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {

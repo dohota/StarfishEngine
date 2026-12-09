@@ -23,47 +23,7 @@ Additional Resources:
 Community Documentation: https://docs.neoforged.net/  
 NeoForged Discord: https://discord.neoforged.net/
 
-gensis/
-├── core/
-│   ├── agent/
-│   ├── schema/
-│   ├── registry/
-│   ├── validation/
-│   └── permissions/
-│
-├── runtime/
-│   ├── declarative/
-│   ├── javascript/
-│   ├── lua/
-│   └── wasm/
-│
-├── inference/
-│   ├── api/
-│   ├── ollama/
-│   └── llamacpp/
-│
-├── platforms/
-│   ├── neoforge-1.21.1/
-│   ├── forge-1.20.1/
-│   └── fabric/
-│
-├── integrations/
-│   ├── kubejs/
-│   ├── jei/
-│   ├── create/
-│   └── ftb-quests/
-│
-├── knowledge/
-│   ├── api/
-│   ├── examples/
-│   └── mod-docs/
-│
-├── training/
-│   ├── datasets/
-│   ├── evaluation/
-│   └── finetune/
-
-vscode里发消息：curl http://127.0.0.1:11434/api/chat \
+vscode终端：curl http://127.0.0.1:11434/api/chat \
 -H "Content-Type: application/json" \
 -d '{
     "model": "qwen2.5-coder:3b",
@@ -114,3 +74,5 @@ F3 + T	客户端资源包重载
 4级热加载	项目自有脚本运行时，局部替换单个函数	
 
 v0.0: geneis——test.js测试kubejs的热加载
+v0.1: 增加了一些java文件
+处理一下warning里的空值问题，rhinos，probejs的使用。以及我整个项目未来架构，是不是最好的方案，注释写在哪，有许多路径，ai型号什么的不能写死
