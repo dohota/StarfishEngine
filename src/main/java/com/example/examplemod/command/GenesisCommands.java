@@ -19,6 +19,7 @@ import net.neoforged.neoforge.event.server.ServerStoppingEvent;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
+import java.util.Objects;
 
 public final class GenesisCommands {
 
@@ -52,8 +53,9 @@ public final class GenesisCommands {
                                         .then(
                                                 Commands.argument(
                                                         "message",
-                                                        StringArgumentType
-                                                                .greedyString()
+                                                        Objects.requireNonNull(
+        StringArgumentType.greedyString()
+    )
                                                 ).executes(context ->
                                                         chat(
                                                                 context.getSource(),

@@ -91,3 +91,11 @@ Example mod description.
 # stop your mod loading on the server for example.
 #[features.${mod_id}]
 #openGLVersion="[3.2,)"
+
+[[dependencies.${mod_id}]]
+modId="kubejs"
+type="required"
+versionRange="[2101.7.2-build.381,)"
+ordering="AFTER"
+side="BOTH"
+# NeoForge 会在加载 Genesis 前检查 KubeJS 是否存在以及版本是否符合要求

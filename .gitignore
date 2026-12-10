@@ -38,3 +38,12 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
+
+# Game and AI logs
+*.log
+logs/
+crash-reports/
+
+# Generated AI data 不要提交ai自动生产的代码和对话记录等
+generated-scripts/
+chat-history/
